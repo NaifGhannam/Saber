@@ -11,7 +11,7 @@ import SwiftUI
 struct SaberApp: App {
     var body: some Scene {
         WindowGroup {
-            ContentView()
+            LoginView()
         }
     }
 }
